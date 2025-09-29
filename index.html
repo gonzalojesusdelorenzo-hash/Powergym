@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerGym - Entrená duro, cambiá tu vida</title>
+  <style>
+    /* Reset básico */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 { color: #ff4b2b; }
+
+    nav a {
+      color: #fff;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover { color: #ff4b2b; }
+
+    /* Hero */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero h2 { font-size: 3rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+
+    .btn {
+      background: #ff4b2b;
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn:hover { background: #e63e20; }
+
+    /* Secciones */
+    section {
+      padding: 4rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .services, .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #f4f4f4;
+      padding: 2rem;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover { background: #eaeaea; transform: translateY(-5px); }
+
+    .plans .card {
+      border: 2px solid #ff4b2b;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    footer a { color: #ff4b2b; text-decoration: none; }
+
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 2rem; }
+      nav a { margin-left: 1rem; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PowerGym</h1>
+    <nav>
+      <a href="#about">Nosotros</a>
+      <a href="#services">Servicios</a>
+      <a href="#plans">Planes</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Entrená duro, cambiá tu vida</h2>
+    <p>El gimnasio donde tus metas se convierten en realidad</p>
+    <a href="#contact" class="btn">Unite hoy</a>
+  </section>
+
+  <!-- Sobre nosotros -->
+  <section id="about">
+    <h2>Sobre PowerGym</h2>
+    <p>En PowerGym creemos en el poder de la disciplina, el esfuerzo y la motivación. Contamos con el mejor equipamiento y un equipo de profesionales listos para guiarte en tu transformación física y mental.</p>
+  </section>
+
+  <!-- Servicios -->
+  <section id="services">
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Pesas e Hipertrofia</h3>
+        <p>Zona completa de musculación para ganar fuerza y masa muscular.</p>
+      </div>
+      <div class="card">
+        <h3>Crossfit & Funcional</h3>
+        <p>Entrenamientos de alta intensidad que desafían tus límites.</p>
+      </div>
+      <div class="card">
+        <h3>Clases Grupales</h3>
+        <p>Zumba, Spinning, Boxeo y más, para entrenar en comunidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planes -->
+  <section id="plans">
+    <h2>Planes de Entrenamiento</h2>
+    <div class="plans">
+      <div class="card">
+        <h3>Básico</h3>
+        <p>Acceso de lunes a viernes</p>
+        <p><strong>$20.000/mes</strong></p>
+      </div>
+      <div class="card">
+        <h3>Intermedio</h3>
+        <p>Acceso todos los días + 2 clases grupales</p>
+        <p><strong>$30.000/mes</strong></p>
+      </div>
+      <div class="card">
+        <h3>Premium</h3>
+        <p>Acceso total + plan personalizado + nutrición</p>
+        <p><strong>$50.000/mes</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contact">
+    <h2>Contacto</h2>
+    <p>📍 Av. Siempre Fuerte 123, Concordia</p>
+    <p>📞 123-456-789</p>
+    <p>📧 info@powergym.com</p>
+    <a href="https://wa.me/549123456789" class="btn">Escribinos por WhatsApp</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 PowerGym | Síguenos en 
+      <a href="#">Instagram</a> · 
+      <a href="#">Facebook</a>
+    </p>
+  </footer>
+</body>
+</html>
